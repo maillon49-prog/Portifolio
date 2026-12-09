@@ -127,3 +127,13 @@ html.motion-ready .reveal-item.is-visible{opacity:1;transform:translateY(0)}
 }
 @media(max-width:370px){.hero h1{font-size:39px}.eyebrow{font-size:8px}.hero-actions .button{font-size:11px}.feature-top{align-items:flex-start}.featured-content h3{font-size:46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html.motion-ready .reveal-item{opacity:1!important;transform:none!important}}
+
+/* Formação preservada do portfólio anterior */
+.education-block{margin-top:62px;padding-top:36px;border-top:1px solid var(--stroke)}
+.education-block>div:first-child h3{margin:0 0 24px;font-size:clamp(24px,3vw,33px)}
+.education-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.education-grid>div{display:flex;flex-direction:column;gap:8px;padding:22px;border:1px solid var(--stroke);border-radius:14px;background:rgba(255,255,255,.027)}
+.education-grid span{font-size:10px;font-weight:800;letter-spacing:.08em;color:#ffabc3}
+.education-grid strong{font-size:14px;line-height:1.55}
+.education-grid small{font-size:12px;line-height:1.6;color:#a6a3b6}
+@media(max-width:900px){.education-grid{grid-template-columns:1fr}.education-block{margin-top:43px}}
