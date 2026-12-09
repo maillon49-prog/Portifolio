@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7ef">
+  <meta name="theme-color" content="#13141c">
   <meta name="description" content="Portfólio de Maillon Andrade, desenvolvedor back-end em formação na UNINTER. Conheça o FipNexo e outros projetos com Node.js, Express, Java e APIs REST.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -43,20 +43,22 @@
   </header>
 
   <main id="conteudo" tabindex="-1">
-    <section class="hero container" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="status"><span aria-hidden="true"></span>Em busca de estágio</p>
-        <h1 id="hero-title">Maillon <em>Andrade</em></h1>
-        <p class="hero-role">Desenvolvedor back-end em formação</p>
-        <p class="hero-description">Curso Análise e Desenvolvimento de Sistemas na UNINTER e construo projetos com APIs, lógica de servidor e interfaces web.</p>
-        <div class="actions">
-          <a class="button button-primary" href="#projetos">Ver trabalhos <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+    <section class="hero-wrap" aria-labelledby="hero-title">
+      <div class="hero container">
+        <div class="hero-copy">
+          <p class="status"><span aria-hidden="true"></span>Em busca de estágio</p>
+          <h1 id="hero-title">Maillon <em>Andrade</em></h1>
+          <p class="hero-role">Desenvolvedor back-end em formação</p>
+          <p class="hero-description">Curso Análise e Desenvolvimento de Sistemas na UNINTER e construo projetos com APIs, lógica de servidor e interfaces web.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projetos">Ver trabalhos <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
+        <figure class="portrait">
+          <img src="img/foto%20de%20Perfil.jpg" width="507" height="564" alt="Retrato de Maillon Andrade" fetchpriority="high">
+        </figure>
       </div>
-      <figure class="portrait">
-        <img src="img/foto%20de%20Perfil.jpg" width="507" height="564" alt="Retrato de Maillon Andrade" fetchpriority="high">
-      </figure>
     </section>
 
     <section class="section work-section" id="projetos" tabindex="-1" aria-labelledby="work-title">
@@ -71,7 +73,7 @@
             <div class="feature-copy">
               <p class="eyebrow">Projeto em destaque · Web + API</p>
               <h3 id="fipnexo-title">FipNexo</h3>
-              <p>Aplicação para pesquisar carros pelo nome do modelo e consultar os valores da tabela FIPE por ano e combustível.</p>
+              <p>Aplicação de consulta de veículos na tabela FIPE. O projeto contempla carros, motos e caminhões e apresenta os valores por ano e combustível.</p>
               <ul class="tags" aria-label="Tecnologias do FipNexo">
                 <li>JavaScript</li>
                 <li>Node.js</li>
@@ -80,10 +82,10 @@
                 <li>HTML e CSS</li>
               </ul>
               <div class="actions">
-                <a class="button button-primary" href="https://fipnexo.onrender.com/">Abrir FipNexo <span aria-hidden="true">↗</span></a>
-                <a class="button button-secondary" href="https://github.com/maillon49-prog/FipNexo">Código do FipNexo <span aria-hidden="true">↗</span></a>
+                <a class="button button-primary" href="https://fipnexo.onrender.com/" target="_blank" rel="noopener">Abrir demo do FipNexo <span aria-hidden="true">↗</span></a>
+                <a class="button button-secondary" href="https://github.com/maillon49-prog/FipNexo" target="_blank" rel="noopener">Código do FipNexo <span aria-hidden="true">↗</span></a>
               </div>
-              <p class="deploy-note">A primeira visita após inatividade pode demorar no Render.</p>
+              <p class="deploy-note">Na demo atual, teste a busca por modelo de carro. A primeira visita pode demorar no Render.</p>
             </div>
             <figure class="feature-media">
               <img src="assets/fipnexo.webp" width="1120" height="900" loading="lazy" alt="Interface do FipNexo com resultados para Onix e valores FIPE expandidos por ano e combustível">
@@ -105,6 +107,10 @@
         <h3 class="other-heading">Outros projetos</h3>
         <div class="project-grid">
           <article class="project">
+            <figure class="project-preview project-preview-calc">
+              <img src="assets/calculadora.webp" width="1040" height="590" loading="lazy" alt="Calculadora com o resultado de 42 × 3 e a operação no histórico">
+              <figcaption>Histórico de operações</figcaption>
+            </figure>
             <p class="eyebrow">Web + API</p>
             <h4>Calculadora Full-Stack</h4>
             <p>Calculadora web que envia operações para uma rota POST, valida entradas no servidor e salva o histórico no navegador.</p>
@@ -112,11 +118,15 @@
               <li>JavaScript</li><li>Node.js</li><li>Express</li><li>localStorage</li>
             </ul>
             <div class="project-links">
-              <a class="text-link" href="https://maillon49-prog.github.io/calculadora-Com-API/" aria-label="Testar a Calculadora Full-Stack">Testar <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://maillon49-prog.github.io/calculadora-Com-API/" target="_blank" rel="noopener" aria-label="Testar a Calculadora Full-Stack">Testar <span aria-hidden="true">↗</span></a>
               <a class="text-link" href="https://github.com/maillon49-prog/calculadora-Com-API" aria-label="Código da Calculadora Full-Stack">Código <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="project">
+            <figure class="project-preview project-preview-jokenpo">
+              <img src="assets/jokenpo.webp" width="1040" height="590" loading="lazy" alt="Tela do JoKenPo com o placar e as jogadas de uma rodada contra o computador">
+              <figcaption>Rodada contra o computador</figcaption>
+            </figure>
             <p class="eyebrow">Jogo + API</p>
             <h4>JoKenPo com API</h4>
             <p>Jogo de pedra, papel e tesoura em que uma API Express processa a rodada contra o computador e a interface atualiza o placar.</p>
@@ -124,11 +134,15 @@
               <li>JavaScript</li><li>Node.js</li><li>Express</li><li>Fetch</li>
             </ul>
             <div class="project-links">
-              <a class="text-link" href="https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/" aria-label="Jogar JoKenPo com API">Jogar <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/" target="_blank" rel="noopener" aria-label="Jogar JoKenPo com API">Jogar <span aria-hidden="true">↗</span></a>
               <a class="text-link" href="https://github.com/maillon49-prog/Jogo-de-JoKemPo-com-API" aria-label="Código do JoKenPo com API">Código <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="project">
+            <figure class="project-preview project-preview-java">
+              <img src="assets/banco-java.webp" width="1040" height="590" loading="lazy" alt="Trecho de Main.java que imprime o saldo e desenha o menu de operações no terminal">
+              <figcaption>Trecho do código</figcaption>
+            </figure>
             <p class="eyebrow">Aplicação de terminal</p>
             <h4>Banco Java</h4>
             <p>Simulador bancário com contas fictícias, saque, depósito e transferências Pix simuladas. Exercita validação e regras de negócio no terminal.</p>
@@ -136,11 +150,15 @@
               <li>Java</li><li>Maven</li><li>JLine</li>
             </ul>
             <div class="project-links">
-              <a class="text-link" href="https://github.com/maillon49-prog/BancoJava/releases" aria-label="Versões para Windows do Banco Java">Versões para Windows <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/maillon49-prog/BancoJava/releases" target="_blank" rel="noopener" aria-label="Versões para Windows do Banco Java">Versões para Windows <span aria-hidden="true">↗</span></a>
               <a class="text-link" href="https://github.com/maillon49-prog/BancoJava" aria-label="Código do Banco Java">Código <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="project">
+            <figure class="project-preview project-preview-vet">
+              <img src="assets/veterinario.webp" width="1040" height="590" loading="lazy" alt="Tela de consulta do protótipo veterinário com o cadastro fictício de Luna">
+              <figcaption>Consulta com dados fictícios</figcaption>
+            </figure>
             <p class="eyebrow">Protótipo web</p>
             <h4>Sistema Veterinário</h4>
             <p>Protótipo para cadastrar, consultar, editar e excluir registros de pets. Usa formulários, validação de campos e armazenamento no navegador.</p>
@@ -148,7 +166,7 @@
               <li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li>
             </ul>
             <div class="project-links">
-              <a class="text-link" href="https://maillon49-prog.github.io/Sistema-veterin-rio/" aria-label="Abrir demo do Sistema Veterinário">Abrir demo <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://maillon49-prog.github.io/Sistema-veterin-rio/" target="_blank" rel="noopener" aria-label="Abrir demo do Sistema Veterinário">Abrir demo <span aria-hidden="true">↗</span></a>
               <a class="text-link" href="https://github.com/maillon49-prog/Sistema-veterin-rio" aria-label="Código do Sistema Veterinário">Código <span aria-hidden="true">↗</span></a>
             </div>
           </article>
