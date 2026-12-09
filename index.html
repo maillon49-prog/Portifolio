@@ -3,185 +3,223 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b13">
-  <meta name="description" content="Portfólio de Maillon Andrade, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor back-end em formação. Projetos com JavaScript, Node.js, Express, Java e APIs REST.">
+  <meta name="theme-color" content="#f7f7ef">
+  <meta name="description" content="Portfólio de Maillon Andrade, desenvolvedor back-end em formação na UNINTER. Conheça o FipNexo e outros projetos com Node.js, Express, Java e APIs REST.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Maillon Andrade — Desenvolvedor Back-end">
-  <meta property="og:description" content="Projetos reais, integrações de APIs e desenvolvimento de aplicações web. Conheça meu trabalho.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Maillon Andrade | Desenvolvedor back-end em formação">
+  <meta property="og:description" content="Projetos de Maillon Andrade com Node.js, Express, Java e APIs REST.">
   <meta property="og:url" content="https://maillon49-prog.github.io/Portifolio/">
-  <meta property="og:image" content="https://maillon49-prog.github.io/Portifolio/assets/readme-cover.svg">
-  <title>Maillon Andrade — Projetos & Desenvolvimento</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:image" content="https://maillon49-prog.github.io/Portifolio/img/foto%20de%20Perfil.jpg">
+  <meta property="og:image:width" content="507">
+  <meta property="og:image:height" content="564">
+  <meta property="og:image:alt" content="Retrato de Maillon Andrade">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://maillon49-prog.github.io/Portifolio/">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <title>Maillon Andrade | Desenvolvedor back-end em formação</title>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-  <header class="site-header">
+  <header class="site-header" id="inicio">
     <div class="container header-inner">
-      <a class="logo" href="#inicio" aria-label="Maillon Andrade, voltar ao início">
-        <span class="logo-mark" aria-hidden="true">M<span>.</span></span>
-        <span class="logo-name">Maillon <strong>Andrade</strong></span>
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">M<span>.</span></span>
+        Maillon Andrade
       </a>
-      <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#inicio">Início</a>
-        <a href="#projeto-destaque">Destaque</a>
-        <a href="#projetos">Projetos</a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+        Menu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+        <a href="#projetos">Trabalhos</a>
         <a href="#sobre">Sobre</a>
         <a href="#tecnologias">Tecnologias</a>
+        <a href="#formacao">Formação</a>
+        <a class="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a>
       </nav>
-      <a class="header-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação para celular" hidden>
-      <a href="#inicio">Início</a><a href="#projeto-destaque">Destaque</a><a href="#projetos">Projetos</a>
-      <a href="#sobre">Sobre</a><a href="#tecnologias">Tecnologias</a><a href="#contato">Contato</a>
-    </nav>
   </header>
 
-  <main id="conteudo">
-    <section class="hero container" id="inicio" aria-labelledby="hero-title">
+  <main id="conteudo" tabindex="-1">
+    <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> ESTUDANTE DE ADS · EM BUSCA DE ESTÁGIO</p>
-        <p class="hero-intro">Olá, sou Maillon Andrade <span aria-hidden="true">✳</span></p>
-        <h1 id="hero-title">Transformando <span class="line-accent">aprendizado</span> em <span class="line-outline">software.</span></h1>
-        <p class="hero-subtitle">Desenvolvedor <strong>back-end em formação.</strong> Crio aplicações, integro APIs e aprendo resolvendo problemas que aparecem no código — e fora dele.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projeto-destaque">Conhecer meu trabalho <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="https://github.com/maillon49-prog" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="hero-footnote">
-          <span class="tiny-rule" aria-hidden="true"></span>
-          <span>JavaScript · Node.js · Express · Java</span>
+        <p class="status"><span aria-hidden="true"></span>Em busca de estágio</p>
+        <h1 id="hero-title">Maillon <em>Andrade</em></h1>
+        <p class="hero-role">Desenvolvedor back-end em formação</p>
+        <p class="hero-description">Curso Análise e Desenvolvimento de Sistemas na UNINTER e construo projetos com APIs, lógica de servidor e interfaces web.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projetos">Ver trabalhos <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="photo-light" aria-hidden="true"></div>
-        <div class="photo-frame">
-          <img src="img/foto%20de%20Perfil.jpg" alt="Retrato de Maillon Andrade" fetchpriority="high">
-          <span class="photo-label">MAILLON / DEV</span>
-        </div>
-        <div class="code-float" aria-label="Exemplo ilustrativo de uma resposta de API">
-          <div class="code-head"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>api/response.json</span><span class="code-http">200 OK</span></div>
-          <div class="code-body"><span>{</span><span> &nbsp; <i>"projeto"</i>: <b>"FipNexo"</b>,</span><span> &nbsp; <i>"status"</i>: <b>"online"</b>,</span><span> &nbsp; <i>"stack"</i>: <b>"Node.js"</b></span><span>}</span></div>
-          <div class="code-bottom"><span class="status-dot" aria-hidden="true"></span> Construindo e evoluindo</div>
-        </div>
-        <div class="hero-sticker"><span class="sticker-star" aria-hidden="true">✳</span> Aprender.<br>Construir.<br>Evoluir.</div>
-      </div>
+      <figure class="portrait">
+        <img src="img/foto%20de%20Perfil.jpg" width="507" height="564" alt="Retrato de Maillon Andrade" fetchpriority="high">
+      </figure>
     </section>
 
-    <div class="container">
-      <div class="proof-strip" aria-label="Resumo do perfil">
-        <div><span class="proof-icon" aria-hidden="true">↗</span><strong>Aplicações publicadas</strong><small>Projetos que podem ser explorados</small></div>
-        <div><span class="proof-icon" aria-hidden="true">{ }</span><strong>APIs e integrações</strong><small>Requisições, rotas e dados</small></div>
-        <div><span class="proof-icon" aria-hidden="true">◈</span><strong>Aprendizado contínuo</strong><small>ADS · UNINTER</small></div>
-      </div>
-    </div>
-
-    <section class="section featured-section" id="projeto-destaque" aria-labelledby="featured-title">
+    <section class="section work-section" id="projetos" tabindex="-1" aria-labelledby="work-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="section-kicker">01 / PROJETO EM DESTAQUE</p><h2 id="featured-title">Da ideia ao <span class="heading-accent">deploy.</span></h2></div>
-          <p class="section-lead">Meu projeto mais recente reúne interface, servidor, integração externa e uma aplicação de verdade disponível na web.</p>
+          <h2 id="work-title">Últimos trabalhos</h2>
+          <a class="text-link" href="https://github.com/maillon49-prog?tab=repositories">Todos no GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <article class="featured-card">
-          <div class="featured-image">
-            <img src="assets/project-fipnexo.svg" alt="Ilustração conceitual da interface do FipNexo, com pesquisa de veículos e cartões de preço" loading="lazy">
-            <div class="featured-image-caption"><span class="status-dot" aria-hidden="true"></span> ILUSTRAÇÃO DO PROJETO <span>↗</span></div>
-          </div>
-          <div class="featured-content">
-            <div class="feature-top"><span class="feature-number">PROJETO 01 / WEB + API</span><span class="feature-tag">Disponível online</span></div>
-            <h3>FipNexo<span class="brand-period">.</span></h3>
-            <p class="featured-description">Uma aplicação para pesquisar modelos de veículos e consultar preços da tabela FIPE. O navegador conversa com meu servidor Express, que consulta uma API externa e organiza os dados para a interface.</p>
-            <div class="project-detail">
-              <span>O QUE COLOQUEI EM PRÁTICA</span>
-              <p>Rotas HTTP, parâmetros de consulta, fetch assíncrono, manipulação do DOM, tratamento de respostas e publicação no Render.</p>
+
+        <article class="feature" id="projeto-destaque" tabindex="-1" aria-labelledby="fipnexo-title">
+          <div class="feature-main">
+            <div class="feature-copy">
+              <p class="eyebrow">Projeto em destaque · Web + API</p>
+              <h3 id="fipnexo-title">FipNexo</h3>
+              <p>Aplicação para pesquisar carros pelo nome do modelo e consultar os valores da tabela FIPE por ano e combustível.</p>
+              <ul class="tags" aria-label="Tecnologias do FipNexo">
+                <li>JavaScript</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>API REST</li>
+                <li>HTML e CSS</li>
+              </ul>
+              <div class="actions">
+                <a class="button button-primary" href="https://fipnexo.onrender.com/">Abrir FipNexo <span aria-hidden="true">↗</span></a>
+                <a class="button button-secondary" href="https://github.com/maillon49-prog/FipNexo">Código do FipNexo <span aria-hidden="true">↗</span></a>
+              </div>
+              <p class="deploy-note">A primeira visita após inatividade pode demorar no Render.</p>
             </div>
-            <div class="tech-tags"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>API REST</span><span>Render</span></div>
-            <div class="feature-actions">
-              <a class="button button-primary" href="https://fipnexo.onrender.com/" target="_blank" rel="noopener noreferrer">Explorar aplicação <span aria-hidden="true">↗</span></a>
-              <a class="button button-ghost" href="https://github.com/maillon49-prog/FipNexo" target="_blank" rel="noopener noreferrer">Ver código <span aria-hidden="true">↗</span></a>
-            </div>
-            <p class="deploy-note">Hospedado no plano gratuito do Render: a primeira visita após inatividade pode demorar um pouco.</p>
+            <figure class="feature-media">
+              <img src="assets/fipnexo.webp" width="1120" height="900" loading="lazy" alt="Interface do FipNexo com resultados para Onix e valores FIPE expandidos por ano e combustível">
+              <figcaption>Consulta real no FipNexo</figcaption>
+            </figure>
           </div>
+          <dl class="feature-details">
+            <div>
+              <dt>Desafio técnico</dt>
+              <dd>Separar a busca de modelos da consulta de preços. O servidor Express usa o código FIPE para buscar os valores na API externa quando o usuário expande um resultado.</dd>
+            </div>
+            <div>
+              <dt>O que aprendi</dt>
+              <dd>Usar <code>fetch</code> assíncrono, atualizar o DOM após a resposta e evitar requisições duplicadas para valores já carregados.</dd>
+            </div>
+          </dl>
         </article>
-        <div class="architecture-line" aria-label="Etapas da consulta no FipNexo">
-          <span>Interface web</span><span aria-hidden="true">→</span><span>Servidor Express</span><span aria-hidden="true">→</span><span>API de veículos</span><span aria-hidden="true">→</span><span>Resultados FIPE</span>
+
+        <h3 class="other-heading">Outros projetos</h3>
+        <div class="project-grid">
+          <article class="project">
+            <p class="eyebrow">Web + API</p>
+            <h4>Calculadora Full-Stack</h4>
+            <p>Calculadora web que envia operações para uma rota POST, valida entradas no servidor e salva o histórico no navegador.</p>
+            <ul class="tags" aria-label="Tecnologias da Calculadora">
+              <li>JavaScript</li><li>Node.js</li><li>Express</li><li>localStorage</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://maillon49-prog.github.io/calculadora-Com-API/" aria-label="Testar a Calculadora Full-Stack">Testar <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/maillon49-prog/calculadora-Com-API" aria-label="Código da Calculadora Full-Stack">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <p class="eyebrow">Jogo + API</p>
+            <h4>JoKenPo com API</h4>
+            <p>Jogo de pedra, papel e tesoura em que uma API Express processa a rodada contra o computador e a interface atualiza o placar.</p>
+            <ul class="tags" aria-label="Tecnologias do JoKenPo">
+              <li>JavaScript</li><li>Node.js</li><li>Express</li><li>Fetch</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/" aria-label="Jogar JoKenPo com API">Jogar <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/maillon49-prog/Jogo-de-JoKemPo-com-API" aria-label="Código do JoKenPo com API">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <p class="eyebrow">Aplicação de terminal</p>
+            <h4>Banco Java</h4>
+            <p>Simulador bancário com contas fictícias, saque, depósito e transferências Pix simuladas. Exercita validação e regras de negócio no terminal.</p>
+            <ul class="tags" aria-label="Tecnologias do Banco Java">
+              <li>Java</li><li>Maven</li><li>JLine</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/maillon49-prog/BancoJava/releases" aria-label="Versões para Windows do Banco Java">Versões para Windows <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/maillon49-prog/BancoJava" aria-label="Código do Banco Java">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <p class="eyebrow">Protótipo web</p>
+            <h4>Sistema Veterinário</h4>
+            <p>Protótipo para cadastrar, consultar, editar e excluir registros de pets. Usa formulários, validação de campos e armazenamento no navegador.</p>
+            <ul class="tags" aria-label="Tecnologias do Sistema Veterinário">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://maillon49-prog.github.io/Sistema-veterin-rio/" aria-label="Abrir demo do Sistema Veterinário">Abrir demo <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/maillon49-prog/Sistema-veterin-rio" aria-label="Código do Sistema Veterinário">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="projetos" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <div><p class="section-kicker">02 / OUTROS PROJETOS</p><h2 id="projects-title">Experiência feita <span class="heading-accent">na prática.</span></h2></div>
-        <p class="section-lead">Cada projeto representa uma habilidade que venho construindo: lógica, integração, organização e resolução de problemas.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <a class="project-thumb" href="https://maillon49-prog.github.io/calculadora-Com-API/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Calculadora Full-Stack"><img src="assets/project-calculadora.svg" alt="Ilustração da Calculadora Full-Stack" loading="lazy"><span class="corner-arrow" aria-hidden="true">↗</span></a>
-          <div class="project-body"><p class="project-type">02 / WEB + API</p><h3>Calculadora Full-Stack</h3><p>Interface que envia operações para uma API e apresenta os resultados, com validação e histórico local.</p><p class="project-insight"><strong>Aprendizado:</strong> comunicação entre cliente e servidor, rota POST e tratamento de entradas.</p><div class="tech-tags"><span>JavaScript</span><span>Express</span><span>localStorage</span></div><div class="project-links"><a href="https://maillon49-prog.github.io/calculadora-Com-API/" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><a href="https://github.com/maillon49-prog/calculadora-Com-API" target="_blank" rel="noopener noreferrer">Repositório ↗</a></div></div>
-        </article>
-        <article class="project-card">
-          <a class="project-thumb" href="https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/" target="_blank" rel="noopener noreferrer" aria-label="Abrir JoKenPo com API"><img src="assets/project-jokenpo.svg" alt="Ilustração do jogo JoKenPo" loading="lazy"><span class="corner-arrow" aria-hidden="true">↗</span></a>
-          <div class="project-body"><p class="project-type">03 / JOGO + API</p><h3>JoKenPo com API</h3><p>Um jogo de pedra, papel e tesoura que processa rodadas por meio de requisições a um servidor.</p><p class="project-insight"><strong>Aprendizado:</strong> endpoints, lógica de jogo, validação e integração com fetch.</p><div class="tech-tags"><span>JavaScript</span><span>Node.js</span><span>Express</span></div><div class="project-links"><a href="https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><a href="https://github.com/maillon49-prog/Jogo-de-JoKemPo-com-API" target="_blank" rel="noopener noreferrer">Repositório ↗</a></div></div>
-        </article>
-        <article class="project-card">
-          <a class="project-thumb" href="https://github.com/maillon49-prog/BancoJava" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório Banco Java"><img src="assets/project-banco-java.svg" alt="Ilustração do projeto Banco Java" loading="lazy"><span class="corner-arrow" aria-hidden="true">↗</span></a>
-          <div class="project-body"><p class="project-type">04 / JAVA · TERMINAL</p><h3>Banco Java</h3><p>Aplicação de terminal para exercitar operações bancárias simuladas e regras de negócio.</p><p class="project-insight"><strong>Aprendizado:</strong> lógica, fluxo de operações e organização de código em Java.</p><div class="tech-tags"><span>Java</span><span>Maven</span><span>Console</span></div><div class="project-links"><a href="https://github.com/maillon49-prog/BancoJava" target="_blank" rel="noopener noreferrer">Ver código ↗</a><a href="https://github.com/maillon49-prog/BancoJava#readme" target="_blank" rel="noopener noreferrer">Documentação ↗</a></div></div>
-        </article>
-        <article class="project-card">
-          <a class="project-thumb" href="https://maillon49-prog.github.io/Sistema-veterin-rio/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Sistema Veterinário"><img src="assets/project-veterinario.svg" alt="Ilustração do Sistema Veterinário" loading="lazy"><span class="corner-arrow" aria-hidden="true">↗</span></a>
-          <div class="project-body"><p class="project-type">05 / SISTEMA WEB</p><h3>Sistema Veterinário</h3><p>Protótipo para cadastro e organização de informações de animais e responsáveis.</p><p class="project-insight"><strong>Aprendizado:</strong> formulários, manipulação do DOM e armazenamento no navegador.</p><div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="https://maillon49-prog.github.io/Sistema-veterin-rio/" target="_blank" rel="noopener noreferrer">Abrir sistema ↗</a><a href="https://github.com/maillon49-prog/Sistema-veterin-rio" target="_blank" rel="noopener noreferrer">Repositório ↗</a></div></div>
-        </article>
-      </div>
-      <div class="all-work"><p>Esses são alguns dos projetos que documentei. Os demais estão disponíveis no GitHub.</p><a href="https://github.com/maillon49-prog?tab=repositories" target="_blank" rel="noopener noreferrer">Explorar todos os repositórios ↗</a></div>
-    </section>
-
-    <section class="section about-section" id="sobre" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-copy"><p class="section-kicker">03 / QUEM ESTÁ POR TRÁS DO CÓDIGO</p><h2 id="about-title">Curiosidade, tentativa e <span class="heading-accent">evolução constante.</span></h2><p>Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER e estou construindo minha trajetória como desenvolvedor, com interesse especial pelo back-end.</p><p>Gosto de entender como cada parte funciona: da requisição que sai do navegador à resposta que chega ao usuário. Por isso, transformo meus estudos em projetos que posso testar, refatorar, corrigir e publicar.</p><a class="text-link" href="https://github.com/maillon49-prog" target="_blank" rel="noopener noreferrer">Acompanhar meu GitHub <span aria-hidden="true">↗</span></a></div>
-        <div class="about-panel">
-          <p class="panel-kicker">MEU FOCO ATUAL</p>
-          <div class="focus-item"><span>01</span><div><h3>Back-end e APIs</h3><p>Node.js, Express, endpoints e integração de serviços.</p></div></div>
-          <div class="focus-item"><span>02</span><div><h3>Fundamentos sólidos</h3><p>Lógica, leitura de código, validações e boas práticas.</p></div></div>
-          <div class="focus-item"><span>03</span><div><h3>Dados e persistência</h3><p>SQL, modelagem e uso consciente de bancos de dados.</p></div></div>
-          <div class="about-note"><span class="status-dot" aria-hidden="true"></span> Interesse em oportunidades de estágio remoto em desenvolvimento.</div>
+    <div class="container profile-grid">
+      <section id="sobre" tabindex="-1" aria-labelledby="about-title">
+        <h2 id="about-title">Sobre mim</h2>
+        <p>O que mais me interessa no back-end é acompanhar o caminho de uma requisição, da entrada do usuário à resposta que volta para a interface.</p>
+        <p>Uso meus projetos pessoais para praticar rotas HTTP, validação de dados e integração de serviços. Busco um estágio em desenvolvimento, de preferência remoto.</p>
+      </section>
+      <section id="tecnologias" tabindex="-1" aria-labelledby="tech-title">
+        <h2 id="tech-title">Tecnologias</h2>
+        <div class="skill-group">
+          <h3>Usei em projetos</h3>
+          <ul class="tags">
+            <li>JavaScript</li><li>Node.js</li><li>Express</li><li>Java</li><li>HTML</li><li>CSS</li><li>APIs REST</li><li>Git e GitHub</li>
+          </ul>
         </div>
-      </div>
-    </section>
-
-    <section class="section container" id="tecnologias" aria-labelledby="tech-title">
-      <div class="section-heading"><div><p class="section-kicker">04 / TECNOLOGIAS</p><h2 id="tech-title">Ferramentas para <span class="heading-accent">construir.</span></h2></div><p class="section-lead">Não é uma lista de tecnologias que digo dominar. É um retrato honesto do que utilizo e do que estou estudando.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card"><div class="skill-icon">01</div><h3>Uso nos projetos</h3><p>Ferramentas com as quais já construí funcionalidades e aplicações.</p><div class="skill-list"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>HTML</span><span>Git / GitHub</span><span>APIs REST</span></div></article>
-        <article class="skill-card"><div class="skill-icon">02</div><h3>Em desenvolvimento</h3><p>Conhecimentos que estou aprofundando enquanto pratico.</p><div class="skill-list"><span>CSS responsivo</span><span>Java</span><span>SQL / MySQL</span><span>Testes</span></div></article>
-        <article class="skill-card"><div class="skill-icon">03</div><h3>Explorando</h3><p>Assuntos que complementam meus estudos em sistemas e automação.</p><div class="skill-list"><span>Python</span><span>Estruturas de dados</span><span>Boas práticas</span><span>Deploy</span></div></article>
-      </div>
-      <div class="learning-banner"><div><span class="learning-symbol" aria-hidden="true">✳</span><strong>Formação em andamento</strong><span>Análise e Desenvolvimento de Sistemas · UNINTER</span></div><a href="#contato">Vamos conversar ↗</a></div>
-      <div class="education-block" aria-labelledby="education-title">
-        <div><p class="section-kicker">FORMAÇÃO E APRENDIZADO</p><h3 id="education-title">Uma base que continua crescendo.</h3></div>
-        <div class="education-grid">
-          <div><span>EM ANDAMENTO</span><strong>Análise e Desenvolvimento de Sistemas</strong><small>UNINTER · Graduação EAD</small></div>
-          <div><span>FORMAÇÃO COMPLEMENTAR</span><strong>Programação e Desenvolvimento de Software</strong><small>Curso profissionalizante · 600 horas</small></div>
-          <div><span>FORMAÇÃO CONCLUÍDA</span><strong>Gestão da Tecnologia da Informação</strong><small>Formação concluída</small></div>
+        <div class="skill-group">
+          <h3>Estou estudando</h3>
+          <ul class="tags">
+            <li>SQL e MySQL</li><li>Testes</li><li>Modelagem de dados</li><li>Autenticação</li>
+          </ul>
         </div>
-      </div>
+      </section>
+    </div>
+
+    <section class="container education" id="formacao" tabindex="-1" aria-labelledby="education-title">
+      <h2 id="education-title">Formação e cursos</h2>
+      <dl class="education-list">
+        <div>
+          <dt>Análise e Desenvolvimento de Sistemas</dt>
+          <dd>Graduação EAD · UNINTER · Em andamento</dd>
+        </div>
+        <div>
+          <dt>Gestão da Tecnologia da Informação</dt>
+          <dd>Formação concluída</dd>
+        </div>
+        <div>
+          <dt>Programação e Desenvolvimento de Software</dt>
+          <dd>Curso complementar · 600 horas</dd>
+        </div>
+        <div>
+          <dt>Informática Básica</dt>
+          <dd>Curso complementar · Concluído</dd>
+        </div>
+      </dl>
     </section>
 
-    <section class="section contact-wrap" id="contato" aria-labelledby="contact-title">
-      <div class="container contact-card">
-        <div class="contact-copy"><p class="section-kicker">05 / CONTATO</p><h2 id="contact-title">Vamos construir <span class="heading-accent">algo juntos?</span></h2><p>Estou buscando experiência prática, projetos colaborativos e oportunidades de estágio em desenvolvimento. Se meu trabalho despertou seu interesse, podemos conversar.</p></div>
-        <div class="contact-links"><a class="button button-primary" href="https://www.linkedin.com/in/maillon-andrade-571905389/" target="_blank" rel="noopener noreferrer">Falar pelo LinkedIn ↗</a><a class="button button-outline" href="https://wa.me/5511964771710" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp ↗</a></div>
+    <section class="contact" id="contato" tabindex="-1" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div>
+          <h2 id="contact-title">Vamos conversar?</h2>
+          <p>Estou disponível para conversar sobre oportunidades de estágio em desenvolvimento.</p>
+        </div>
+        <div class="actions">
+          <a class="button button-primary" href="https://www.linkedin.com/in/maillon-andrade-571905389/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/maillon49-prog">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://wa.me/5511964771710">WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer"><div class="container footer-main"><a class="logo" href="#inicio"><span class="logo-mark" aria-hidden="true">M<span>.</span></span><span class="logo-name">Maillon <strong>Andrade</strong></span></a><span>Desenvolvedor back-end em formação.</span><div><a href="https://github.com/maillon49-prog" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/maillon-andrade-571905389/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><div class="container footer-last"><span>© <span id="year">2026</span> Maillon Andrade</span><span>Construído com HTML, CSS e JavaScript · Ícones originais por <a href="https://icons8.com" target="_blank" rel="noopener noreferrer">Icons8</a></span></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Maillon Andrade</p>
+      <a class="text-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>

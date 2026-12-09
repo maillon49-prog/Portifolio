@@ -1,38 +1,35 @@
-# Portfólio — Maillon Andrade
+# Portfólio de Maillon Andrade
 
-Portfólio pessoal de Maillon Andrade, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor back-end em formação.
+Portfólio de Maillon Andrade, estudante de Análise e Desenvolvimento de Sistemas na UNINTER e desenvolvedor back-end em formação. Reúne projetos pessoais, formação e canais de contato.
 
-**Site:** https://maillon49-prog.github.io/Portifolio/
-
-## Redesign proposto
-
-- FipNexo como aplicação em destaque, com demonstração pública no Render e repositório.
-- Conteúdo reorganizado para apresentar decisões técnicas e aprendizados, não apenas tecnologias.
-- Layout editorial escuro, responsivo e acessível, sem frameworks.
-- Menu para celular, indicador de rolagem, destaque de navegação e animações discretas com suporte a movimento reduzido.
-- Mantém os projetos e os links que já estavam no portfólio.
+[Acessar o portfólio](https://maillon49-prog.github.io/Portifolio/)
 
 ## Projetos
 
-- FipNexo: https://github.com/maillon49-prog/FipNexo
-- Calculadora Full-Stack: https://github.com/maillon49-prog/calculadora-Com-API
-- JoKenPo com API: https://github.com/maillon49-prog/Jogo-de-JoKemPo-com-API
-- Banco Java: https://github.com/maillon49-prog/BancoJava
-- Sistema Veterinário: https://github.com/maillon49-prog/Sistema-veterin-rio
+- [FipNexo](https://github.com/maillon49-prog/FipNexo) pesquisa carros pelo nome do modelo e consulta valores da tabela FIPE. [Aplicação no Render](https://fipnexo.onrender.com/)
+- [Calculadora Full-Stack](https://github.com/maillon49-prog/calculadora-Com-API) envia operações a uma API Express e mantém o histórico no navegador. [Demonstração](https://maillon49-prog.github.io/calculadora-Com-API/)
+- [JoKenPo com API](https://github.com/maillon49-prog/Jogo-de-JoKemPo-com-API) processa rodadas de pedra, papel e tesoura em uma API. [Demonstração](https://maillon49-prog.github.io/Jogo-de-JoKemPo-com-API/)
+- [Banco Java](https://github.com/maillon49-prog/BancoJava) simula operações bancárias em um terminal. [Versões para Windows](https://github.com/maillon49-prog/BancoJava/releases)
+- [Sistema Veterinário](https://github.com/maillon49-prog/Sistema-veterin-rio) é um protótipo web de cadastro e consulta de pets. [Demonstração](https://maillon49-prog.github.io/Sistema-veterin-rio/)
+
+A imagem do FipNexo registra uma consulta real por Onix. Os valores mostrados na captura refletem a consulta feita naquele momento. A primeira visita ao Render após inatividade pode demorar.
 
 ## Executar localmente
 
-Abra index.html no navegador ou utilize uma extensão de servidor estático. Nenhuma instalação de dependências é necessária.
+O site usa HTML, CSS e JavaScript sem dependências de instalação ou etapa de build. Abra `index.html` no navegador ou inicie um servidor estático na raiz do repositório.
+
+```sh
+python -m http.server 8000
+```
+
+[Abrir o servidor local](http://localhost:8000/)
 
 ## Estrutura
 
-- index.html: conteúdo semântico
-- style.css: visual e responsividade
-- script.js: navegação e animações
-- assets/project-fipnexo.svg: ilustração original do projeto em destaque
-- assets/: ilustrações de projetos existentes
-- img/: foto de perfil e ícones da versão anterior
+- `index.html` contém as seções, os projetos, a navegação e os metadados.
+- `style.css` reúne estilos, componentes e regras de responsividade.
+- `script.js` controla o menu móvel e atualiza o ano do rodapé.
+- `assets/` guarda a captura do FipNexo e o favicon.
+- `img/` guarda o retrato de Maillon Andrade.
 
-As artes SVG dos projetos são ilustrações e não capturas de tela. O FipNexo no GitHub atualmente apresenta consulta de carros; outras categorias em desenvolvimento não são anunciadas como concluídas.
-
-Este redesign foi preparado em branch de revisão, antes de alterar o site público.
+Consulte o [AGENTS.md](AGENTS.md) para atualizar projetos, testar mudanças e publicar no GitHub Pages.
